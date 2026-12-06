@@ -457,7 +457,7 @@ h1 em { font-style: italic; color: var(--green); }
 /* ---------------------------------------------------------------- Parcours */
 .story-section { padding-top: 40px; }
 .story { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 48px; align-items: start; }
-.story-visual { position: sticky; top: 96px; }
+.story-visual { position: sticky; top: 104px; }
 .story-frame {
   position: relative; height: 380px; border: 1px solid var(--line); border-radius: 18px;
   background: #fff; box-shadow: var(--shadow); overflow: hidden;
@@ -468,7 +468,7 @@ h1 em { font-style: italic; color: var(--green); }
   transition: opacity 600ms ease, transform 900ms ease;
 }
 .story-img.is-active { opacity: 1; transform: scale(1); }
-.story-steps { display: flex; flex-direction: column; gap: 18px; padding-bottom: 40px; }
+.story-steps { display: flex; flex-direction: column; gap: 18px; padding-bottom: 200px; }
 .story-step {
   padding: 22px 24px; border-radius: 18px; border: 1px solid transparent;
   transition: background 300ms ease, border-color 300ms ease, transform 300ms ease;
