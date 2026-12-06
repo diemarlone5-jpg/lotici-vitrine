@@ -38,6 +38,7 @@
 
   <!-- HERO -->
   <section class="hero">
+    <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="eyebrow"><span class="dot"></span> Logiciel de gestion foncière · Côte d'Ivoire</p>
@@ -73,10 +74,10 @@
 
     <div class="wrap">
       <ul class="stats reveal">
-        <li><strong>12</strong><span>modules opérationnels</span></li>
-        <li><strong>0</strong><span>double vente possible</span></li>
-        <li><strong>100 %</strong><span>hors ligne</span></li>
-        <li><strong>24 h</strong><span>sauvegarde automatique</span></li>
+        <li><strong data-count="12">12</strong><span>modules opérationnels</span></li>
+        <li><strong data-count="0">0</strong><span>double vente possible</span></li>
+        <li><strong data-count="100" data-suffix=" %">100 %</strong><span>hors ligne</span></li>
+        <li><strong data-count="24" data-suffix=" h">24 h</strong><span>sauvegarde automatique</span></li>
       </ul>
     </div>
   </section>
@@ -171,6 +172,46 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg>
           <h3>Journal d'audit</h3><p>Qui a fait quoi, quand, avec l'état précédent. Non modifiable.</p>
         </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- PARCOURS -->
+  <section class="section story-section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">En pratique</p>
+        <h2>Trois gestes, et la parcelle est vendue</h2>
+        <p class="section-sub">Le même écran suit l'opération du premier clic jusqu'au reçu.</p>
+      </div>
+
+      <div class="story">
+        <div class="story-visual">
+          <div class="story-frame">
+            <img src="img/carte.jpg" alt="Un lot positionné sur la carte" class="story-img is-active" data-i="0" loading="lazy" />
+            <img src="img/dashboard.jpg" alt="Tableau de bord des encaissements" class="story-img" data-i="1" loading="lazy" />
+            <img src="img/vente.jpg" alt="Suivi de l'échéancier" class="story-img" data-i="2" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="story-steps">
+          <article class="story-step" data-step="0">
+            <span class="story-num">01</span>
+            <h3>Vous créez le lot</h3>
+            <p>Îlot, référence, surface, prix. Une coordonnée GPS et le lot apparaît sur la carte.</p>
+          </article>
+          <article class="story-step" data-step="1">
+            <span class="story-num">02</span>
+            <h3>Vous encaissez</h3>
+            <p>Acompte, espèces, virement ou mobile money. Le reçu est numéroté et part en PDF.</p>
+          </article>
+          <article class="story-step" data-step="2">
+            <span class="story-num">03</span>
+            <h3>Vous suivez</h3>
+            <p>Échéancier, solde, retard de paiement. La relance se prépare en un clic.</p>
+          </article>
+        </div>
       </div>
     </div>
   </section>

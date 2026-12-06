@@ -23,3 +23,48 @@ const header = document.querySelector(".site-header");
 const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 8);
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
+
+
+// --- Chiffres animés au défilement ------------------------------------------
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const counters = document.querySelectorAll("[data-count]");
+if (counters.length && !reduceMotion && "IntersectionObserver" in window) {
+  const animate = (element) => {
+    const target = Number(element.dataset.count);
+    const suffix = element.dataset.suffix ?? "";
+    const duration = 1200;
+    const start = performance.now();
+    const tick = (now) => {
+      const progress = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      element.textContent = Math.round(target * eased) + suffix;
+      if (progress < 1) requestAnimationFrame(tick);
+      else element.textContent = target + suffix;
+    };
+    requestAnimationFrame(tick);
+  };
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) { animate(entry.target); observer.unobserve(entry.target); }
+    }
+  }, { threshold: 0.6 });
+  counters.forEach((counter) => observer.observe(counter));
+}
+
+// --- Parcours : la capture suit l'étape visible ------------------------------
+const steps = document.querySelectorAll("[data-step]");
+const images = document.querySelectorAll(".story-img");
+if (steps.length && images.length && "IntersectionObserver" in window) {
+  const show = (index) => {
+    images.forEach((img) => img.classList.toggle("is-active", img.dataset.i === String(index)));
+    steps.forEach((step) => step.classList.toggle("is-active", step.dataset.step === String(index)));
+  };
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) show(entry.target.dataset.step);
+    }
+  }, { rootMargin: "-45% 0px -45% 0px", threshold: 0 });
+  steps.forEach((step) => observer.observe(step));
+  show(0);
+}
