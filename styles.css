@@ -14,7 +14,9 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%; scroll-behavior: smooth; }
 
 body {
   margin: 0;
@@ -419,8 +421,29 @@ h1 em { font-style: italic; color: var(--green); }
 }
 
 @media (max-width: 720px) {
+  .js .reveal { transition-duration: 380ms; }
+  .aurora span { opacity: 0.4; }
   .nav { display: none; }
-  .header-inner { height: 66px; }
+  .header-inner { height: 62px; gap: 10px; }
+  .brand img { width: 104px; }
+  .header-cta {
+    margin-left: auto;
+    padding: 9px 13px;
+    font-size: 13px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .eyebrow { font-size: 10px; letter-spacing: 0.1em; line-height: 1.5; }
+  .hero { padding-top: 40px; }
+  .hero h1 { font-size: clamp(32px, 9vw, 44px); }
+  .hero-sub { font-size: 16px; }
+  .hero-actions .btn { width: 100%; }
+  .section { padding: 56px 0; }
+  .section-head h2 { font-size: clamp(24px, 6.4vw, 30px); }
+  .story-frame { height: 220px; }
+  .story-visual { top: 70px; }
+  .floating-card { display: none; }
+  .cta-inner { padding: 40px 20px; }
   .hero { padding-top: 48px; }
   .section { padding: 64px 0; }
   .floating-card { right: 10px; bottom: -18px; }
@@ -487,4 +510,11 @@ h1 em { font-style: italic; color: var(--green); }
 @media (prefers-reduced-motion: reduce) {
   .aurora span { animation: none !important; }
   .story-img { transition: none; }
+}
+
+
+/* Les liens d'ancre ne doivent pas cacher le titre sous l'en-tête fixe. */
+section[id], div[id], h2[id] { scroll-margin-top: 84px; }
+@media (max-width: 720px) {
+  section[id], div[id], h2[id] { scroll-margin-top: 72px; }
 }

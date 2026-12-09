@@ -15,6 +15,14 @@ if ("IntersectionObserver" in window) {
   );
 
   reveals.forEach((element) => observer.observe(element));
+
+  // Filet de sécurité : sur un téléphone lent, un onglet en arrière-plan ou un
+  // navigateur qui rate l'observation, le contenu doit rester visible.
+  const revealAll = () => reveals.forEach((element) => element.classList.add("in"));
+  window.addEventListener("load", () => setTimeout(revealAll, 1200));
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) setTimeout(revealAll, 400);
+  });
 } else {
   reveals.forEach((element) => element.classList.add("in"));
 }
