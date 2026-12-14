@@ -573,7 +573,3 @@ section[id], div[id], h2[id] { scroll-margin-top: 84px; }
   .wa-float { right: 14px; bottom: 14px; width: 52px; height: 52px; }
   .faq details { padding: 16px 16px; }
 }
-
-/* Le sous-titre italique du hero passe en plus petit : la phrase reste lisible. */
-.hero h1 em { display: block; font-size: 0.52em; line-height: 1.2; margin-top: 10px; }
-@media (max-width: 720px) { .hero h1 em { font-size: 0.6em; } }
