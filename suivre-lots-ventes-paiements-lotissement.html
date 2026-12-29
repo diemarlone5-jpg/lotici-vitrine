@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Suivre les lots, ventes et paiements d'un lotissement | LOTI'CI</title>
+<meta name="description" content="Méthode simple pour suivre les lots, les réservations, les ventes et les paiements d'un lotissement — et ce que le logiciel LOTI'CI automatise : statuts, échéanciers, reçus, impayés." />
+<link rel="canonical" href="https://diemarlone5-jpg.github.io/lotici-vitrine/suivre-lots-ventes-paiements-lotissement.html" />
+<meta property="og:title" content="Suivre les lots, ventes et paiements d'un lotissement | LOTI'CI" />
+<meta property="og:description" content="Méthode simple pour suivre les lots, les réservations, les ventes et les paiements d'un lotissement — et ce que le logiciel LOTI'CI automatise : statuts, échéanciers, reçus, impayés." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://diemarlone5-jpg.github.io/lotici-vitrine/suivre-lots-ventes-paiements-lotissement.html" />
+<meta property="og:image" content="img/dashboard.jpg" />
+<meta name="theme-color" content="#146336" />
+<link rel="icon" href="img/favicon-64.png" sizes="64x64" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .article { max-width: 760px; padding: 52px 0 80px; }
+  .crumb { font-size: 13px; color: var(--muted); margin-bottom: 26px; }
+  .crumb a { color: var(--muted); text-decoration: none; }
+  .crumb a:hover { color: var(--green); }
+  .article h1 { font-size: clamp(34px, 4.2vw, 50px); margin-bottom: 18px; }
+  .article h2 { font-size: clamp(24px, 2.6vw, 32px); margin: 46px 0 14px; }
+  .article h3 { font-size: 20px; margin: 28px 0 8px; }
+  .article p { margin: 0 0 16px; }
+  .article ul, .article ol { margin: 0 0 18px; padding-left: 22px; }
+  .article li { margin-bottom: 9px; }
+  .article a { color: var(--green); }
+  .note { background: var(--cream-2); border-left: 3px solid var(--green); border-radius: 12px; padding: 18px 22px; margin: 26px 0; }
+  .note p:last-child { margin-bottom: 0; }
+  .cta-box { background: var(--green-deep); color: #eef3ec; border-radius: 20px; padding: 30px 32px; margin-top: 52px; }
+  .cta-box h2 { color: #fff; margin: 0 0 10px; font-size: clamp(22px, 2.4vw, 30px); }
+  .cta-box p { color: #c9dbce; margin-bottom: 18px; }
+  .cta-box a.btn { display: inline-block; }
+  .faq-q { margin: 28px 0 6px; font-family: "Fraunces", Georgia, serif; font-size: 21px; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Comment suivre les lots, les ventes et les paiements d'un lotissement",
+      "description": "Méthode simple pour suivre les lots, les réservations, les ventes et les paiements d'un lotissement — et ce que le logiciel LOTI'CI automatise : statuts, échéanciers, reçus, impayés.",
+      "inLanguage": "fr",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "mainEntityOfPage": "https://diemarlone5-jpg.github.io/lotici-vitrine/suivre-lots-ventes-paiements-lotissement.html",
+      "author": {
+        "@type": "Organization",
+        "name": "LOTI'CI",
+        "url": "https://diemarlone5-jpg.github.io/lotici-vitrine/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "LOTI'CI"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://diemarlone5-jpg.github.io/lotici-vitrine/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Suivre lots, ventes et paiements",
+          "item": "https://diemarlone5-jpg.github.io/lotici-vitrine/suivre-lots-ventes-paiements-lotissement.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand" aria-label="LOTI'CI, accueil">
+      <img src="img/logo-web.png" alt="LOTI'CI" width="150" height="61" />
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html#modules">Modules</a>
+      <a href="index.html#carte">Cartographie</a>
+      <a href="index.html#securite">Sécurité</a>
+      <a href="index.html#deploiement">Déploiement</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary header-cta" href="https://wa.me/2250709355240?text=Bonjour%2C%20je%20vous%20contacte%20concernant%20LOTI%27CI.%20Je%20souhaite%20une%20d%C3%A9monstration%20du%20logiciel%20pour%20la%20gestion%20de%20mon%20lotissement." target="_blank" rel="noopener">Demander une démo</a>
+  </div>
+</header>
+<main class="wrap article">
+  <p class="crumb"><a href="index.html">Accueil</a> › Suivre lots, ventes et paiements</p>
+  <h1>Comment suivre les lots, les ventes et les paiements d'un lotissement</h1>
+  <p class="lead">Un lotissement bien tenu repose sur une seule chose : un registre juste, à jour, que
+  tout le monde peut consulter. Voici la méthode, étape par étape — et ce qu'un logiciel comme LOTI'CI
+  vient automatiser.</p>
+
+  <h2>1. Un registre des lots, à jour au jour le jour</h2>
+  <p>Chaque lot doit pouvoir être identifié sans ambiguïté : une référence, un îlot, une superficie,
+  un prix et un statut — disponible, réservé, vendu, bloqué ou en litige. Le registre doit refléter la
+  réalité du terrain au jour le jour.</p>
+  <ul>
+    <li>Le statut change <strong>à cause d'une action</strong> (réservation, vente, blocage), pas d'une
+    saisie à la main ;</li>
+    <li>chaque lot a une position sur la carte, pour le retrouver sur le terrain ;</li>
+    <li>une seule personne détient le registre de référence : pas deux fichiers qui divergent.</li>
+  </ul>
+  <p>Dans LOTI'CI, le registre des lots est la source de tout le reste : une réservation, une vente,
+  un paiement mettent le statut à jour sans double saisie.</p>
+
+  <h2>2. Réserver un lot sans risquer la double réservation</h2>
+  <p>La double vente arrive presque toujours de la même façon : deux commerciaux, un même lot, deux
+  fichiers différents. La parade est simple : <strong>une réservation doit être enregistrée dans un
+  endroit unique</strong>, et ce même endroit doit refuser le second enregistrement.</p>
+  <p>Dans LOTI'CI, la réservation se fait par un clic sur un lot disponible. Si quelqu'un d'autre a
+  réservé entre-temps, l'opération est rejetée par la base de données. Il n'y a pas de « doublon
+  oublié » : la seconde réservation échoue.</p>
+
+  <h2>3. Passer de la réservation à la vente, avec un échéancier</h2>
+  <ul>
+    <li>Le prix total, l'acompte versé et le solde réparti en échéances avec leurs dates ;</li>
+    <li>la vente devient un dossier avec sa référence, son historique et ses paiements ;</li>
+    <li>chaque échéance qui n'est pas payée à sa date sort automatiquement dans les impayés.</li>
+  </ul>
+
+  <h2>4. Encaisser et délivrer un reçu à chaque versement</h2>
+  <p>Un encaissement n'est complet que s'il laisse une trace : un reçu numéroté, daté, avec le montant
+  en chiffres et en lettres, le moyen de paiement, l'identité de l'acheteur et la mention légale —
+  LOTI'CI est un outil de gestion, le transfert de propriété relève de l'ACD et du notaire.</p>
+  <ul>
+    <li>paiements partiels ou complets : espèces, virement, chèque, Mobile Money ;</li>
+    <li>le solde restant dû se met à jour à chaque versement ;</li>
+    <li>le reçu est disponible en PDF, prêt à imprimer ou à envoyer.</li>
+  </ul>
+
+  <h2>5. Surveiller les impayés au lieu de les attendre</h2>
+  <p>Un retard se rattrape mieux à 5 jours qu'à 60. L'écran <strong>Impayés</strong> liste chaque
+  échéance en retard avec son montant et son ancienneté, et classe la relance selon le retard.
+  La méthode détaillée est ici : <a href="gerer-impayes-lotissement.html">Gérer les impayés dans un
+  lotissement</a>.</p>
+
+  <h2>6. Savoir où en est le lotissement, en une page</h2>
+  <p>Un tableau de bord utile répond à trois questions : ce qui a été vendu, ce qui a été encaissé,
+  ce qui reste à encaisser — et ce qui est en retard. Dans LOTI'CI, ces chiffres sont calculés sur vos
+  données enregistrées, jamais saisis à la main, et exportables en Excel pour votre comptable.</p>
+
+  <h2>Ce qui casse quand on reste sur un cahier ou Excel</h2>
+  <ul>
+    <li>deux versions du fichier circulent, et personne ne sait laquelle est la bonne ;</li>
+    <li>un lot est vendu deux fois parce que la réservation n'avait pas été notée ;</li>
+    <li>le solde d'un acheteur est recalculé à la main, avec des erreurs ;</li>
+    <li>le départ d'un commercial emporte sa version du fichier ;</li>
+    <li>impossible de dire qui a modifié un prix, ou quand.</li>
+  </ul>
+
+  <h2>Ce que LOTI'CI automatise</h2>
+  <ul>
+    <li>statuts des lots, réservations, ventes et échéanciers ;</li>
+    <li>reçus numérotés et solde restant dû ;</li>
+    <li>liste des impayés, niveaux de relance et message WhatsApp prêt à envoyer ;</li>
+    <li>rapprochement des relevés Wave / Orange Money ;</li>
+    <li>journal d'activité, exports Excel, carte du lotissement hors ligne.</li>
+  </ul>
+  <p>Voir le détail du logiciel : <a href="logiciel-gestion-lotissement-cote-divoire.html">Logiciel de
+  gestion de lotissement en Côte d'Ivoire</a>.</p>
+
+  <div class="cta-box">
+    <h2>Voir LOTI'CI en démonstration</h2>
+    <p>15 minutes sur WhatsApp ou en visio, avec vos propres cas : un lotissement, quelques lots, un échéancier.</p>
+    <a class="btn btn-primary" href="https://wa.me/2250709355240?text=Bonjour%2C%20je%20vous%20contacte%20concernant%20LOTI%27CI.%20Je%20souhaite%20une%20d%C3%A9monstration%20du%20logiciel%20pour%20la%20gestion%20de%20mon%20lotissement." target="_blank" rel="noopener">Demander une démo sur WhatsApp</a>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <img src="img/logo-web.png" alt="LOTI'CI" width="130" height="53" loading="lazy" />
+      <p class="footer-note">Gestion foncière, faite pour la Côte d'Ivoire.</p>
+    </div>
+    <div>
+      <h4>Produit</h4>
+      <a href="index.html#modules">Modules</a>
+      <a href="index.html#carte">Cartographie</a>
+      <a href="index.html#securite">Sécurité</a>
+    </div>
+    <div>
+      <h4>Guides</h4>
+      <a href="logiciel-gestion-lotissement-cote-divoire.html">Logiciel de gestion de lotissement</a>
+      <a href="suivre-lots-ventes-paiements-lotissement.html">Suivre lots, ventes et paiements</a>
+      <a href="gerer-impayes-lotissement.html">Gérer les impayés</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="mailto:diemarlone5@gmail.com">diemarlone5@gmail.com</a>
+      <span>Abidjan, Côte d'Ivoire</span>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p>
+      © 2026 LOTI'CI. LOTI'CI est un outil de gestion interne : il ne réalise pas de
+      transfert de propriété. Toute mutation foncière relève de l'arrêté de concession
+      définitive (ACD) et de l'intervention d'un notaire.
+    </p>
+  </div>
+</footer>
+</body>
+</html>

@@ -381,7 +381,7 @@ h1 em { font-style: italic; color: var(--green); }
 
 /* Footer */
 .site-footer { border-top: 1px solid var(--line); padding: 48px 0 32px; background: var(--cream); }
-.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 32px; align-items: start; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; align-items: start; }
 .footer-grid img { width: 120px; margin-bottom: 10px; }
 .footer-note { color: var(--muted); font-size: 13.5px; }
 .site-footer h4 {

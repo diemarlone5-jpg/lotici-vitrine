@@ -1,0 +1,31 @@
+# LOTI'CI
+
+> Logiciel de gestion foncière pour lotisseurs en Côte d'Ivoire : lotissements, îlots, lots, acheteurs, réservations, ventes, paiements échelonnés, reçus, impayés et cartographie. Installé sur l'ordinateur du client, fonctionne hors ligne.
+
+LOTI'CI est un logiciel de bureau (Windows 10/11) installé chez le lotisseur. Il n'y a ni abonnement ni compte en ligne obligatoire : la base de données est sur la machine du client, sauvegardée chaque soir. L'accès se fait dans le navigateur du poste, ou depuis les autres postes du réseau local. L'outil enregistre ventes et encaissements ; il ne réalise aucun transfert de propriété (ACD, notaire).
+
+## Ce que le logiciel fait
+
+- Projets, îlots et lots : référence, superficie, prix, statut (disponible, réservé, vendu, bloqué, en litige), position sur la carte.
+- Acheteurs : particuliers et entreprises, pièces conservées dans un espace privé.
+- Réservations et ventes : un lot ne peut être réservé ou vendu qu'une seule fois (refus au niveau de la base), vente avec acompte et échéancier.
+- Encaissements : paiements partiels ou complets (espèces, virement, chèque, Mobile Money), reçu numéroté, solde mis à jour.
+- Impayés : échéances en retard classées par niveau de relance (≤ 7 jours, ≤ 30 jours, ≤ 60 jours, au-delà) et message de relance prêt pour WhatsApp.
+- Rapprochement des relevés Wave et Orange Money (CSV ou Excel) par référence d'opération.
+- Commissions des commerciaux, journal d'activité, exports Excel (lots, ventes, encaissements, impayés), rapports.
+- Cartographie hors ligne du lotissement.
+- Reprise de l'historique depuis Excel : acheteurs, lots, ventes passées et paiements.
+- Rôles : propriétaire, administrateur, comptable, commercial, lecteur.
+
+## Pages
+
+- [Accueil](https://diemarlone5-jpg.github.io/lotici-vitrine/index.html): présentation du logiciel, modules, sécurité, déploiement, FAQ.
+- [Logiciel de gestion de lotissement en Côte d'Ivoire](https://diemarlone5-jpg.github.io/lotici-vitrine/logiciel-gestion-lotissement-cote-divoire.html): ce que LOTI'CI prend en charge, pour qui, questions fréquentes.
+- [Suivre les lots, ventes et paiements d'un lotissement](https://diemarlone5-jpg.github.io/lotici-vitrine/suivre-lots-ventes-paiements-lotissement.html): la méthode étape par étape.
+- [Gérer les impayés dans un lotissement](https://diemarlone5-jpg.github.io/lotici-vitrine/gerer-impayes-lotissement.html): niveaux de relance et messages.
+
+## Contact
+
+- WhatsApp (démonstration) : https://wa.me/2250709355240
+- E-mail : diemarlone5@gmail.com
+- Zone : Côte d'Ivoire — Abidjan et l'intérieur du pays
