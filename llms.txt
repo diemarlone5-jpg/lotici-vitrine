@@ -23,6 +23,9 @@ LOTI'CI est un logiciel de bureau (Windows 10/11) installé chez le lotisseur. I
 - [Logiciel de gestion de lotissement en Côte d'Ivoire](https://diemarlone5-jpg.github.io/lotici-vitrine/logiciel-gestion-lotissement-cote-divoire.html): ce que LOTI'CI prend en charge, pour qui, questions fréquentes.
 - [Suivre les lots, ventes et paiements d'un lotissement](https://diemarlone5-jpg.github.io/lotici-vitrine/suivre-lots-ventes-paiements-lotissement.html): la méthode étape par étape.
 - [Gérer les impayés dans un lotissement](https://diemarlone5-jpg.github.io/lotici-vitrine/gerer-impayes-lotissement.html): niveaux de relance et messages.
+- [Logiciel pour lotisseur](https://diemarlone5-jpg.github.io/lotici-vitrine/logiciel-pour-lotisseur-cote-divoire.html): le quotidien du lotisseur, les questions à poser avant de choisir un logiciel, ce que LOTI'CI fait et ne fait pas.
+- [Logiciel de gestion foncière](https://diemarlone5-jpg.github.io/lotici-vitrine/logiciel-gestion-fonciere-cote-divoire.html): géomètre, lotisseur, syndic — ce que « gestion foncière » veut dire et ce que LOTI'CI couvre.
+- [Promoteur immobilier et lotisseur](https://diemarlone5-jpg.github.io/lotici-vitrine/logiciel-promoteur-immobilier-lotisseur.html): lotisseur, promoteur, SCI — ce que le logiciel couvre dans un programme.
 
 ## Contact
 

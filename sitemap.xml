@@ -2,26 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://diemarlone5-jpg.github.io/lotici-vitrine/</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>1.0</priority>
   </url>
   <url>
     <loc>https://diemarlone5-jpg.github.io/lotici-vitrine/logiciel-gestion-lotissement-cote-divoire.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://diemarlone5-jpg.github.io/lotici-vitrine/logiciel-pour-lotisseur-cote-divoire.html</loc>
+    <lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://diemarlone5-jpg.github.io/lotici-vitrine/logiciel-gestion-fonciere-cote-divoire.html</loc>
+    <lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://diemarlone5-jpg.github.io/lotici-vitrine/logiciel-promoteur-immobilier-lotisseur.html</loc>
+    <lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://diemarlone5-jpg.github.io/lotici-vitrine/suivre-lots-ventes-paiements-lotissement.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
   </url>
   <url>
     <loc>https://diemarlone5-jpg.github.io/lotici-vitrine/gerer-impayes-lotissement.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
   </url>
 </urlset>
