@@ -27,6 +27,10 @@ LOTI'CI est un logiciel de bureau (Windows 10/11) installé chez le lotisseur. I
 - [Logiciel de gestion foncière](https://diemarlone5-jpg.github.io/lotici-vitrine/logiciel-gestion-fonciere-cote-divoire.html): géomètre, lotisseur, syndic — ce que « gestion foncière » veut dire et ce que LOTI'CI couvre.
 - [Promoteur immobilier et lotisseur](https://diemarlone5-jpg.github.io/lotici-vitrine/logiciel-promoteur-immobilier-lotisseur.html): lotisseur, promoteur, SCI — ce que le logiciel couvre dans un programme.
 
+## Concepteur
+
+LOTI'CI est conçu et édité par Samuel Marlone, consultant en intelligence artificielle et en cybersécurité, basé à Abidjan (Côte d'Ivoire). Le logiciel est développé et maintenu localement : contrôle d'accès et rôles vérifiés côté serveur, base de données chez le client, licence vérifiée hors ligne, sauvegardes vérifiées par restauration de contrôle.
+
 ## Contact
 
 - WhatsApp (démonstration) : https://wa.me/2250709355240
